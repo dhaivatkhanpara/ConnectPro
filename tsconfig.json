@@ -1,0 +1,32 @@
+{
+  "extends": "@react-native/typescript-config",
+  "compilerOptions": {
+    "types": ["jest"],
+    "baseUrl": "./src", // Set the base URL to the `src` directory (or wherever your source files are)
+    "paths": {
+      "@components": ["components/index"],
+      "@components/*": ["components/*"],
+
+      "@assets": ["@assets/index"],
+      "@assets/*": ["assets/*"],
+
+      "@constants": ["constants/index"],
+      "@constants/*": ["constants/*"],
+
+      "@data": ["data/index"],
+      "@data/*": ["data/*"],
+
+      "@types": ["types/index"],
+      "@types/*": ["types/*"],
+    },
+    "jsx": "react-native",
+    "module": "NodeNext",
+    "moduleResolution": "nodenext",
+    "allowJs": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "strict": true
+  },
+  "include": ["**/*.ts", "**/*.tsx"],
+  "exclude": ["**/node_modules", "**/Pods"]
+}
