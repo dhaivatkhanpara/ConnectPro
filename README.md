@@ -82,7 +82,7 @@ npx react-native run-ios
 
 ## Demo
 
-👉 Add your Loom / screen recording link here
+https://www.loom.com/share/5e9a63ff339d4fb6903d47b2867ba264
 
 ---
 
